@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Kyle Alderton</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav-wrapper">
+    <nav class="nav container">
+      <a href="#hero" class="nav-logo">KA</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <div class="container hero-content">
+      <p class="hero-greeting">Hi, I'm</p>
+      <h1 class="hero-name">Kyle Alderton</h1>
+      <p class="hero-role">
+        <span class="typed-text"></span><span class="cursor">|</span>
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero-bg-shapes" aria-hidden="true">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about section">
+    <div class="container about-grid">
+      <div class="about-image-wrap">
+        <div class="about-avatar" aria-hidden="true">KA</div>
+      </div>
+      <div class="about-text">
+        <h2 class="section-title">About Me</h2>
+        <p>
+          I'm a classified cybersecurity professional and ISSO with 6+ years of experience
+          safeguarding DoD information systems. I specialize in RMF compliance, vulnerability
+          management, STIG implementation, and security event monitoring across classified enclaves
+          using Splunk, Trellix ePO, and ACAS/Nessus.
+        </p>
+        <p>
+          I hold an active TS/SCI clearance and am CISSP and CySA+ certified. My work spans
+          authoring ATO packages, hardening Windows Server and RHEL environments, and building
+          Ansible and PowerShell automation to enforce continuous compliance at scale.
+        </p>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-number">6+</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">TS/SCI</span>
+            <span class="stat-label">Active Clearance</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">CISSP</span>
+            <span class="stat-label">& More Certified</span>
+          </div>
+        </div>
+        <div class="cert-badges">
+          <span>CISSP</span>
+          <span>CySA+</span>
+          <span>Security+</span>
+          <span>ACAS Operator</span>
+          <span>ePO 201 &amp; 301</span>
+        </div>
+        <a href="#contact" class="btn btn-primary">Let's Talk</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="skills section section-alt">
+    <div class="container">
+      <h2 class="section-title centered">Skills</h2>
+      <p class="section-subtitle centered">Tools &amp; disciplines I specialize in</p>
+      <div class="skills-grid">
+
+        <div class="skill-category">
+          <h3>Security Monitoring</h3>
+          <ul>
+            <li><span class="skill-name">Splunk SIEM</span><div class="skill-bar"><div class="skill-fill" data-level="95"></div></div></li>
+            <li><span class="skill-name">ACAS / Nessus</span><div class="skill-bar"><div class="skill-fill" data-level="92"></div></div></li>
+            <li><span class="skill-name">Trellix ePO / HBSS</span><div class="skill-bar"><div class="skill-fill" data-level="93"></div></div></li>
+          </ul>
+        </div>
+
+        <div class="skill-category">
+          <h3>Compliance &amp; RMF</h3>
+          <ul>
+            <li><span class="skill-name">NIST 800-53 / RMF / ATO</span><div class="skill-bar"><div class="skill-fill" data-level="95"></div></div></li>
+            <li><span class="skill-name">DISA STIGs / SCAP</span><div class="skill-bar"><div class="skill-fill" data-level="92"></div></div></li>
+            <li><span class="skill-name">eMASS / Xacta / POA&amp;M</span><div class="skill-bar"><div class="skill-fill" data-level="88"></div></div></li>
+          </ul>
+        </div>
+
+        <div class="skill-category">
+          <h3>Automation &amp; Systems</h3>
+          <ul>
+            <li><span class="skill-name">PowerShell</span><div class="skill-bar"><div class="skill-fill" data-level="85"></div></div></li>
+            <li><span class="skill-name">Ansible</span><div class="skill-bar"><div class="skill-fill" data-level="80"></div></div></li>
+            <li><span class="skill-name">Windows Server / RHEL / AD</span><div class="skill-bar"><div class="skill-fill" data-level="88"></div></div></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="projects section">
+    <div class="container">
+      <h2 class="section-title centered">Projects</h2>
+      <p class="section-subtitle centered">Key professional initiatives &amp; accomplishments</p>
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-icon" aria-hidden="true">⚙️</span>
+          </div>
+          <h3 class="project-title">STIG Automation Pipeline</h3>
+          <p class="project-desc">
+            Engineered Ansible and PowerShell workflows to automate STIG compliance checks and
+            remediation across Windows Server and RHEL systems, reducing high-severity vulnerability
+            exposure by 40%+ within the first year and enabling continuous alignment with DoD mandates.
+          </p>
+          <div class="project-tags">
+            <span>Ansible</span><span>PowerShell</span><span>DISA STIGs</span><span>Windows Server</span><span>RHEL</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-icon" aria-hidden="true">🛡️</span>
+          </div>
+          <h3 class="project-title">Enterprise SIEM &amp; Threat Detection</h3>
+          <p class="project-desc">
+            Built and maintained Splunk correlation rules and dashboards across classified enclaves to
+            identify threats, policy non-compliance, and security incidents. Investigated and documented
+            cyber events end-to-end, producing detailed incident reports and trend analysis for program
+            leadership and government customers.
+          </p>
+          <div class="project-tags">
+            <span>Splunk SIEM</span><span>Trellix ePO</span><span>ACAS/Nessus</span><span>Incident Response</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-icon" aria-hidden="true">📋</span>
+          </div>
+          <h3 class="project-title">RMF Authorization &amp; Compliance Program</h3>
+          <p class="project-desc">
+            Authored and maintained complete RMF ATO packages — SSPs, POA&amp;Ms, and CONMON reports —
+            in eMASS and Xacta. Validated NIST 800-53 technical controls across multiple classified
+            systems and liaised between security teams, sysadmins, and Authorizing Officials to
+            drive timely resolution of compliance findings.
+          </p>
+          <div class="project-tags">
+            <span>RMF / ATO</span><span>NIST 800-53</span><span>eMASS</span><span>Xacta</span><span>SSP / POA&amp;M</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact section section-alt">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <h2 class="section-title">Get In Touch</h2>
+        <p>Open to new opportunities, collaborations, or just a conversation. Don't hesitate to reach out.</p>
+        <ul class="contact-details">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.65 3.44 2 2 0 0 1 3.62 1.25h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l.72-.72a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg>
+            337-718-8457
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            kla6724@gmail.com
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            Active TS/SCI Clearance
+          </li>
+        </ul>
+      </div>
+      <form class="contact-form" id="contact-form" novalidate>
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="What's on your mind?" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+        <p class="form-status" id="form-status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>Built with HTML, CSS &amp; JS &mdash; &copy; <span id="year"></span> Kyle Alderton</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
